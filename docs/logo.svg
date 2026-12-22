@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <path d="M27.5 4H38.5L44 9.5V38.5L38.5 44H9.5L4 38.5V9.5L9.5 4H20.5" stroke="#7FB5EA" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+  <path d="M-6.5-8-4-10.5H.5L2.5-8.5V-6.5L-1-3V3L2.5 6.5V8.5L.5 10.5H-4L-6.5 8Z" transform="translate(20.5 26) rotate(-45)" stroke="#7FB5EA" stroke-width="2.75" stroke-linecap="butt" stroke-linejoin="miter"/>
+  <path d="M26.24 9.12A12.5 12.5 0 0 1 36.73 18.9" stroke="#8C965A" stroke-width="2.2" stroke-linecap="butt"/>
+  <path d="M26.04 14.26A7.4 7.4 0 0 1 31.45 18.97" stroke="#8C965A" stroke-width="2.2" stroke-linecap="butt"/>
+  <polygon points="41,33.5 41,37 37,41 31.5,41 31.5,37.5 35.4,37.5 37.5,35.4 37.5,33.5" fill="#FFB000"/>
+</svg>

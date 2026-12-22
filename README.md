@@ -1,3 +1,5 @@
+<img src="docs/logo.svg" alt="pjsua2.net logo" width="96" height="96">
+
 # pjsua2.net
 
 .NET bindings for [PJSUA2](https://docs.pjsip.org/en/latest/reference/pjsua2/book/index.html)
